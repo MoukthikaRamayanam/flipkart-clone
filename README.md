@@ -46,14 +46,6 @@ It covers the full basic flow of an online store: browsing products, adding them
   - Bootstrap 5 (for layout and responsive design)  
   - Vanilla JavaScript (no frameworks)
 
-- **Storage:**  
-  - Browser **localStorage** for cart items and shipping information
-
-- **Backend (conceptual):**  
-  - The project can be extended with basic backend logic in **C++/Java/Python**,  
-    e.g., console program to simulate product list, cart operations, and order confirmation.  
-  - For this mini‑project, all logic is implemented on the client side for easier demo.
-
 ***
 
 ## How to Run
@@ -68,16 +60,6 @@ It covers the full basic flow of an online store: browsing products, adding them
    - Proceed to **`payment.html`**, choose a payment method, and place the order.  
 
 No server setup is required; everything runs in the browser using static HTML files and JavaScript.
-
-***
-
-## Notes for Viva / Presentation
-
-- Demonstrates understanding of:
-  - DOM manipulation and event handling with pure JavaScript  
-  - Using **localStorage** for simple state management (cart and shipping data)  
-  - Breaking an ecommerce flow into clear pages and modules (products → cart → checkout → payment)  
-- The code is kept beginner‑friendly and commented so you can easily explain the logic during viva.  
 
 ***
 
